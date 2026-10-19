@@ -51,7 +51,7 @@ Selected publications are listed below; see [Google Scholar](https://scholar.goo
 
 </div></div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Under review · 2026</div><img src='projects/CausalEmbed/assets/framework.jpg' alt="CausalEmbed framework" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">TMLR · 2026</div><img src='projects/CausalEmbed/assets/framework.jpg' alt="CausalEmbed framework" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [CausalEmbed: Auto-Regressive Multi-Vector Generation in Latent Space for Visual Document Embedding](/CausalEmbed/)
@@ -163,4 +163,4 @@ Additional publications:
 
 # 🧑‍⚖️ Academic Service
 - **Conference reviewer:** ARR (ACL/EMNLP 2026), AAAI 2025, SIGIR 2026, CIKM 2026, NeurIPS 2026, ICLR 2027.
-- **Journal reviewer:** IEEE TNNLS.
+- **Journal reviewer:** IEEE TNNLS, KBS.
