@@ -12,7 +12,7 @@ redirect_from:
 
 I am an MPhil student in Artificial Intelligence at the Hong Kong University of Science and Technology (Guangzhou), where I am supervised by [Prof. Xuming Hu](https://xuminghu.github.io/). I have also had the opportunity to work with [Prof. Mingxun Zhou](https://wuwuz.github.io/) at HKUST and [Prof. Philip S. Yu](https://cs.uic.edu/profiles/philip-yu/) at the University of Illinois Chicago. Previously, I earned my B.S. in Data Science from Tongji University.
 
-My research focuses on **LLM post-training**, **multimodal learning**, **agent memory**, and **trustworthy AI**. I am particularly interested in understanding why learning methods work and translating those insights into reliable, practical systems. I am grateful to have collaborated with [Weize Liu](https://attention-is-all-i-need.github.io/), [Yibo Yan](https://stupidbuluchacha.github.io/), [Kaichen Huang](https://www.lamda.nju.edu.cn/huangkc/), [Na Min An](https://namin-an.github.io/), [Wenjie Qu](https://quwenjie.github.io/), [Kening Zheng](https://init-neok.github.io/), and [Weiwei Sun](https://sunnweiwei.github.io/). I also sincerely appreciate the guidance and support I have received from all my mentors and collaborators.
+My research focuses on **LLM post-training**, **multimodal learning**, **agent memory**, and **trustworthy AI**. I am particularly interested in understanding why learning methods work and translating those insights into reliable, practical systems. I also sincerely appreciate the guidance and support I have received from all my mentors and collaborators.
 
 You can find my work on [Google Scholar](https://scholar.google.com/citations?user=SJQZDGUAAAAJ), [GitHub](https://github.com/Z1zs), and [OpenReview](https://openreview.net/profile?id=%7EJiahao_Huo2).
 
@@ -129,24 +129,12 @@ Zhiyu Li, Shichao Song, Chenyang Xi, Hanyu Wang, Chen Tang, Simin Niu, Ding Chen
 
 </div></div>
 
-Additional publications:
-- Unveiling Language Routing Isolation in Multilingual MoE Models for Interpretable Subnetwork Adaptation - Kening Zheng, Wei-Chieh Huang, **Jiahao Huo**, Zhonghao Li, Henry Peng Zou, Yibo Yan, Xin Zou, Jungang Li, Junzhuo Li, Hanrong Zhang, Xuming Hu, Philip S. Yu. *EMNLP 2026 Findings.* [Paper](https://arxiv.org/abs/2604.03592)
-- **ErrorRadar:** Benchmarking Complex Mathematical Reasoning of Multimodal Large Language Models via Error Detection — Yibo Yan, Shen Wang, **Jiahao Huo**, Hang Li, Boyan Li, Jiamin Su, Xiong Gao, Yi-Fan Zhang, Tianlong Xu, Zhendong Chu, Aoxiao Zhong, Kun Wang, Hui Xiong, Philip S. Yu, Xuming Hu, Qingsong Wen. *ACL 2026 Findings.* [Paper](https://arxiv.org/abs/2410.04509)
-- **Pierce the Mists, Greet the Sky:** Decipher Knowledge Overshadowing via Knowledge Circuit Analysis — Haoming Huang, Yibo Yan, **Jiahao Huo**, Xin Zou, Xinfeng Li, Kun Wang, Xuming Hu. *EMNLP 2025.* [Paper](https://arxiv.org/abs/2505.14406) · [Code](https://github.com/halfmorepiece/PhantomCircuit) <a class="github-stars" href="https://github.com/halfmorepiece/PhantomCircuit" target="_blank" rel="noreferrer"><img src="https://img.shields.io/github/stars/halfmorepiece/PhantomCircuit?style=flat-square&amp;label=stars" alt="GitHub stars for PhantomCircuit"></a>
-- **EssayJudge:** A Multi-Granular Benchmark for Assessing Automated Essay Scoring Capabilities of MLLMs — Jiamin Su, Yibo Yan, Fangteng Fu, Han Zhang, Jingheng Ye, Xiang Liu, **Jiahao Huo**, Huiyu Zhou, Xuming Hu. *ACL 2025 Findings.* [Paper](https://arxiv.org/abs/2502.11916)
-- **Explainable and Interpretable Multimodal Large Language Models:** A Comprehensive Survey — Yunkai Dang, Kaichen Huang, **Jiahao Huo**, Yibo Yan, Sirui Huang, Dongrui Liu, Mengxi Gao, Jie Zhang, Chen Qian, Kun Wang, Yong Liu, Jing Shao, Hui Xiong, Xuming Hu. *Preprint.* [Paper](https://arxiv.org/abs/2412.02104) · <a href="https://mp.weixin.qq.com/s/I8VgMuvbXtciMAp_y4SKaw" class="paper-link-badge blog-badge" aria-label="Explainable MLLMs survey WeChat blog"><i class="fab fa-weixin" aria-hidden="true"></i> Wechat Blog</a>
-- **Memory in the Age of AI Agents** — Yuyang Hu, Shichun Liu, Yanwei Yue, Guibin Zhang, Boyang Liu, Fangyi Zhu, Jiahang Lin, Honglin Guo, Shihan Dou, Zhiheng Xi, Senjie Jin, Jiejun Tan, Yanbin Yin, Jiongnan Liu, Zeyu Zhang, Zhongxiang Sun, Yutao Zhu, Hao Sun, Boci Peng, Zhenrong Cheng, Xuanbo Fan, Jiaxin Guo, Xinlei Yu, Zhenhong Zhou, Zewen Hu, **Jiahao Huo**, Junhao Wang, Yuwei Niu, Yu Wang, Zhenfei Yin, Xiaobin Hu, Yue Liao, Qiankun Li, Kun Wang, Wangchunshu Zhou, Yixin Liu, Dawei Cheng, Qi Zhang, Tao Gui, Shirui Pan, Yan Zhang, Philip Torr, Zhicheng Dou, Ji-Rong Wen, Xuanjing Huang, Yu-Gang Jiang, Shuicheng Yan. *Preprint.* [Paper](https://arxiv.org/abs/2512.13564) · <a href="https://mp.weixin.qq.com/s/M9RMkieEew52RYMhBvI8-g" class="paper-link-badge blog-badge" aria-label="Memory in the Age of AI Agents WeChat blog"><i class="fab fa-weixin" aria-hidden="true"></i> Wechat Blog</a>
-
 # 📖 Education
 - *2025 – 2026*, **MPhil in Artificial Intelligence**, [The Hong Kong University of Science and Technology (Guangzhou)](https://www.hkust-gz.edu.cn/), Guangzhou, China.
 - *2024 – 2025*, **Exchange Student**, [Technical University of Munich](https://www.tum.de/), School of Computation, Information and Technology, Munich, Germany.
 - *2021 – 2025*, **B.S. in Data Science**, [Tongji University](https://en.tongji.edu.cn/), Shanghai, China — GPA: 91.65/100.
 
 # 💼 Work Experience & Collaborations
-- *Feb 2026 – Jun 2026*, **Visiting Student**, [University of Illinois Chicago](https://www.uic.edu/) & [Carnegie Mellon University](https://www.cmu.edu/), United States.
-  - **Focus:** autoregressive multimodal embeddings, representation learning, and on-policy (self-)distillation.
-  - **Supervisor:** [Prof. Philip S. Yu](https://cs.uic.edu/profiles/philip-yu/) and [Prof. Yiming Yang](https://www.cs.cmu.edu/~yiming/).
-
 
 - *Jun 2025 – Sep 2025*, **Machine Learning Engineer Intern**, [Alibaba Group](https://www.alibabagroup.com/) · [Pixel Lab](https://github.com/alibaba/Taobao3D).
   - **Focus:** repository-scale code understanding, continued pre-training, and model merging.
@@ -163,4 +151,4 @@ Additional publications:
 
 # 🧑‍⚖️ Academic Service
 - **Conference reviewer:** ARR (ACL/EMNLP 2026), AAAI 2025, SIGIR 2026, CIKM 2026, NeurIPS 2026, ICLR 2027.
-- **Journal reviewer:** IEEE TNNLS, KBS.
+- **Journal reviewer:** IEEE TNNLS, KBS, T-IFS.
