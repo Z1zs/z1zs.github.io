@@ -18,6 +18,7 @@ You can find my work on [Google Scholar](https://scholar.google.com/citations?us
 
 
 # 🔥 News
+- *2026 09*: **CausalEmbed** was accepted by TMLR.
 - *2026 02*: Released **CausalEmbed**, an autoregressive multi-vector approach to visual document embedding.
 - *2026.01*: **PMark** was accepted by ICLR 2026 through a direct submission.
 - *2025.09*: One paper submited to ICLR 2026.
